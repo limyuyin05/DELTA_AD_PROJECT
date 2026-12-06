@@ -728,6 +728,8 @@ body {
   font-size: 0.72rem;
   padding: 0.15rem 0.45rem;
   border-radius: 6px;
+  white-space: nowrap;
+  word-break: keep-all;
 }
 
 .empty-state {
